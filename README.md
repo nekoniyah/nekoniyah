@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=svelte,ts,js,bun,nodejs,figma,github,vscode,discord,discordjs,sass,npm,kotlin,java&theme=dark" />
+  <a href="https://go-skill-icons.vercel.app">
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=bun,nodejs,ts,js,discordjs,github,npm,discord,sass,svelte,vscode,idea,kotlin,java,affinity&theme=dark&perline=5" />
   </a>
 </p>
 
